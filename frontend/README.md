@@ -1,70 +1,90 @@
-# Getting Started with Create React App
+SpendWise – Personal Finance Management
+Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+1.Overview
+  ->SpendWise is a full-stack personal finance management application that helps users track income and expenses, monitor financial health, and visualize spending patterns through an interactive dashboard.
+  ->The application is built using a Spring Boot REST API backend and a React frontend with real-time frontend-backend integration.
 
-## Available Scripts
 
-In the project directory, you can run:
+2.Features 
+2.1Add income and expense transactions
+2.2View all financial transactions
+2.3Real-time balance calculation
+2.4Income and expense summary dashboard
+2.5Category-wise transaction tracking
+2.6REST API integration using Axios
+2.7H2 database integration using Spring Data JPA
+2.8Responsive dashboard UI
+2.9Full-stack CRUD architecture
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+3.Tech Stack
+3.1Backend 
+Java
+Spring Boot
+Spring Data JPA
+H2 Database
+Maven
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3.2Frontend 
+React.js
+Axios
+CSS
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+4.Tools 
+Git
+GitHub
+VS Code
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+5.Project Structure
+SpendWise
+├── backend
+└── frontend
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+6.Backend Setup
+6.1Navigate to backend
+cd backend/spendwise
+6.2Run Spring Boot server
+./mvnw spring-boot:run
+6.3Backend runs on:
+http://localhost:8080
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+7.Frontend Setup
+7.1Navigate to frontend
+cd frontend
+7.2Install dependencies
+npm install
+7.3Start React app
+npm start
+7.4Frontend runs on:
+http://localhost:3000
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+8.API Endpoints
+8.1GET
+/api/transactions - Fetch all transactions
+8.2POST
+/api/transactions - Add new transaction
+8.3DELETE
+/api/transactions/{id} - Delete transaction
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+9.Current Features Implemented
+Full-stack React + Spring Boot integration
+Financial summary dashboard
+Transaction CRUD operations
+Dynamic UI updates
+Database persistence using H2
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+10.Planned Improvements
+Pie chart analytics dashboard
+JWT authentication
+MySQL integration
+Edit transaction functionality
+Budget alerts and insights
+Enhanced responsive UI
